@@ -1,0 +1,1 @@
+BASE_URL = "https://pai-erp-dev.pineappleai.cloud/login"
